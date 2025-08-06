@@ -1,0 +1,330 @@
+/* Propiedades del h1 */
+h1 {
+  font-size: 6vh;
+  color: #ffffff;
+  text-align: center;
+  margin-top: 4vh;
+  border-bottom: 0.3vh solid #ffffff;
+  padding-bottom: 1vh;
+  
+}
+
+/* Propiedades del h2 */
+
+h2 {
+  font-size: 4vh;
+  color: #ffffff;
+  text-align: center;
+  margin-top: 4vh;
+  border-bottom: 0.3vh solid #4e342e;
+  padding-bottom: 1vh;
+}
+
+/* Propiedades del h3 */
+
+h3 {
+  font-size: 3vh;
+  margin-top: 3vh;
+  margin-bottom: 1vh;
+  color: #ffcc80;
+}
+
+/* Propiedades separado por Eras */
+/* Lo utilizo tambien como para editar el menu de cada pagina */
+.era-links {
+  list-style: none;
+  padding-left: 0;
+  text-align: center;
+  margin-bottom: 3vh;
+}
+
+.era-links li {
+  margin: 1vh 0;
+}
+
+.era-links a {
+  text-decoration: none;
+  color: #ccc;
+  font-size: 2.5vh;
+}
+/* Propiedades del section Alta Republica */
+.altaRepublica {
+  background-color: #040f131a;
+  border-radius: 1vh;
+  padding: 2vh;
+  margin: 2vh;
+  box-shadow: 0 0 2vh #2e7d32;
+}
+
+.altaRepublica h2 {
+  color: #2e7d32;
+  text-shadow: 0 0 1vh #1d6310;
+}
+.altaRepublica h3 {
+  color: #66bb6a;
+}
+.altaRepublica p {
+  color: #e0f2f1;
+}
+
+/* Propiedades del section Republica Galactica */
+.republicaGalactica {
+  background-color: #040f131a;
+  border-radius: 1vh;
+  padding: 2vh;
+  margin: 2vh;
+  box-shadow: 0 0 2vh #1565c0;
+}
+
+.republicaGalactica h2 {
+  color: #1565c0;
+  text-shadow: 0 0 1vh #42a4f567;
+}
+
+.republicaGalactica h3 {
+  color: #42a5f5;
+}
+
+.republicaGalactica p {
+  color: #e3f2fd;
+}
+
+/* Propiedades del section El Imperio Galactico */
+.imperioGalactico {
+  background-color: #040f131a;
+  border-radius: 1vh;
+  padding: 2vh;
+  margin: 2vh;
+  box-shadow: 0 0 2vh #c62828;
+}
+
+.imperioGalactico h2 {
+  color: #c62828;
+  text-shadow: 0 0 1vh #ef53506c;
+}
+.imperioGalactico h3 {
+  color: #ef5350;
+}
+.imperioGalactico p {
+  color: #fbe9e7;
+}
+
+/* Propiedades del section Resistencia/Primera Orden */
+.resistenciaPrimeraOrden {
+  background-color: #040f131a;
+  border-radius: 1vh;
+  padding: 2vh;
+  margin: 2vh;
+  box-shadow: 0 0 2vh #f9a825;
+}
+
+.resistenciaPrimeraOrden h2 {
+  color: #f9a825;
+  text-shadow: 0 0 1vh #ffc92852;
+}
+.resistenciaPrimeraOrden h3 {
+  color: #ffca28;
+}
+.resistenciaPrimeraOrden p {
+  color: #fff8e1;
+}
+
+/* Propiedades del Section de Naves y Vehiculos */
+
+.cazasEstelares {
+  background-color: #00bfff1a;
+  border-radius: 1vh;
+  padding: 2vh;
+  margin: 2vh;
+  box-shadow: 0 0 2vh #00bfff66;
+}
+
+.cazasEstelares h2 {
+  color: #00bfff;
+  text-shadow: 0 0 1vh #00bfff;
+}
+
+/* Propiedades del Section de Naves Capitales */
+
+.navesCapitales {
+  background-color: #ff4d4d1a;
+  border-radius: 1vh;
+  padding: 2vh;
+  margin: 2vh 0;
+  box-shadow: 0 0 2vh #ff4d4d66;
+}
+
+.navesCapitales h2 {
+  color: #ff4d4d;
+  text-shadow: 0 0 1vh #ff4d4d;
+}
+
+/* Propiedades del Section de Transporte y Carga */
+
+.transporteCarga {
+  background-color: #ffa5001a;
+  border-radius: 1vh;
+  padding: 2vh;
+  margin: 2vh 0;
+  box-shadow: 0 0 2vh #ffa50066;
+}
+
+.transporteCarga h2 {
+  color: #ffa500;
+  text-shadow: 0 0 1vh #ffa500;
+}
+
+/* Propiedades del Section de vehiculos terrestres */
+
+.vehiculosTerrestres {
+  background-color: #32cd321a;
+  border-radius: 1vh;
+  padding: 2vh;
+  margin: 2vh 0;
+  box-shadow: 0 0 2vh #32cd3266;
+}
+
+.vehiculosTerrestres h2 {
+  color: #32cd32;
+  text-shadow: 0 0 1vh #32cd32;
+}
+
+
+/* Propiedades del body */
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-image: url(./imagenes/fondos/naves.jpg);
+  background-color: #1c1c1c;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  color: #f0f0f0;
+  padding-inline: 5vw;
+}
+
+/* Propiedades de p */
+
+p {
+  margin-bottom: 3vh;
+  line-height: 1.6;
+  color: #e0e0e0;
+  max-width: 90vw;
+  font-size: 2.2vh;
+}
+
+/* Propiedades del video y img */
+
+video,
+img {
+  max-width: 100%;
+  height: auto;
+  max-height: 25vh;
+  display: block;
+  margin: 3vh auto;
+  border-radius: 1vh;
+}
+
+/* Propiedades del nav */
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin-bottom: 4vh;
+  text-align: center;
+}
+
+nav li {
+  display: inline-block;
+  margin: 2vw;
+}
+
+nav a {
+  text-decoration: underline;
+  color: #81d4fa;
+  font-weight: bold;
+  font-size: 2vh;
+}
+
+/* Propiedades de li */
+li {
+  color: #f5f5f5;
+}
+
+/* Propiedades de a */
+
+a {
+  color: #81d4fa;
+  text-decoration: none;
+  font-size: 2vh;
+}
+
+/* Propiedades de la frase final de Personajes */
+.finalPersonajes {
+  font-style: italic;
+  color: #ffd54f;
+  text-align: center;
+  border: none;
+  font-size: 4vh;
+  margin-top: 7vh;
+}
+
+/* Propiedades del footer */
+
+footer {
+  background-color: #111;
+  color: #cccccc;
+  text-align: center;
+}
+
+.footerImagenes {
+  background-color: #111;
+  color: #cccccc;
+  text-align: center;
+  padding: 1vh 0;
+  font-size: 1.5vh;
+}
+
+.footerRedes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2vw;
+  margin-bottom: 1vw;
+}
+
+.footerRedes img {
+  width: 3vh;
+ height: auto;
+}
+
+
+section{
+  background-color: #00000023;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: auto;
+  object-fit: cover; /* o 'contain', según el caso */
+  max-height: 800px; /* ajustá según tu diseño */
+}
+
+/*IMAGENES Y VIDEOS CON GRID*/
+
+.contenedor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.contenedor-grid img {
+  width: 50%;
+  height: auto;
+}
+
+
+/*Uso del atributo !important por modificacion de boostrap*/
+body header h1, h2, h3 {
+  color: #ffffff !important;
+}

@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personajes</title>
+    <link rel="stylesheet" href="../style.css" />
+        <!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Íconos de Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  </head>
+  <body>
+
+    <!--Carrusel de bootstrap-->
+
+    <div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="../imagenes/carrusel/carrusel1.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>UNA NUEVA GENERACION DESPIERTA</h5>
+        <p>Elige tu bando</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="../imagenes/carrusel/carrusel2.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>EL LADO OSCURO SALE A LA LUZ</h5>
+        <p>¿Podran con el?</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="../imagenes/carrusel/carrusel3.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>LA BATALLA POR LA GALAXIA, AH COMENZADO</h5>
+        <p>piu piu piuuuu</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+    <!--Titulo Principal mas un breve texto introductorio-->
+    <header>
+      <h1>Personajes</h1>
+      <p>
+        Cada rincón de la galaxia cuenta con figuras inolvidables que marcaron
+        el destino de mundos enteros. En Star Wars, los personajes no son solo
+        nombres o rostros: son leyendas vivas. Desde los valientes Jedi que
+        lucharon por la paz hasta los temidos Sith que anhelaron el poder
+        absoluto, pasando por rebeldes, imperiales, cazarrecompensas y droides
+        con más humanidad que muchos seres vivos. Esta sección es tu puerta de
+        entrada para conocer quiénes fueron, qué defendieron y cómo sus
+        decisiones cambiaron el equilibrio de la Fuerza. Prepárate para
+        descubrir historias que inspiran, aterran y emocionan. Bienvenido al
+        corazón de la saga: sus protagonistas.
+      </p>
+    </header>
+    <main>
+      <!--Navegador-->
+      <nav>
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="./naves_vehiculos.html">Naves y Vehiculos</a></li>
+          <li><a href="./historia.html">Historia</a></li>
+          <li><a href="./batallas_claves.html">Batallas Claves</a></li>
+        </ul>
+      </nav>
+      <!--Personajes separados por eras con descripcion mas imagenes-->
+      <div class="era-links">
+        <h2>Conoceremos a los principales personajes divididos en ERAS</h2>
+        <ul>
+          <li><a href="#alta_republica">Alta República</a></li>
+          <li><a href="#republica_galactica">República Galáctica</a></li>
+          <li><a href="#imperio_galactico">Imperio Galáctico</a></li>
+          <li><a href="#resistencia">Resistencia / Primera Orden</a></li>
+        </ul>
+      </div>
+    </main>
+    <!--Section basado solo para personajes de Alta Republica-->
+    <section class="altaRepublica" id="alta_republica">
+      <h2>Alta República</h2>
+      <p>
+        En la era dorada de la Alta República, la galaxia vivía un tiempo de
+        esplendor, paz y exploración, donde los Jedi eran verdaderos guardianes
+        de la luz. Entre ellos brillaba Avar Kriss, noble y decidida, capaz de
+        sentir la Fuerza como una sinfonía armoniosa. A su lado, el sabio y
+        valiente Stellan Gios representaba el equilibrio entre el deber y la
+        compasión. Pero no todo era serenidad: en las sombras emergía Marchion
+        Ro, líder despiadado de los Nihil, sembrando caos y desafiando el orden
+        Jedi como ninguna amenaza lo había hecho en siglos. Esta era fue el
+        punto de partida de grandes héroes y temibles villanos. ¿Vamos a
+        conocerlos?
+      </p>
+      <!--Abrimos un div para poder editar luego en CSS cada uno de los personajes de este Section-->
+      <div>
+        <h3>
+          Avar Kriss o tambien conocida como La Maestra Jedi de la Armonía
+        </h3>
+        <p>
+          Avar Kriss es una de las figuras más emblemáticas de la era de la Alta
+          República, reconocida por su valentía, sabiduría y profundo vínculo
+          con la Fuerza. Para ella, la Fuerza no es solo energía: es una melodía
+          viva, una sinfonía en la que cada ser tiene su nota única. Esa
+          sensibilidad especial le permite coordinar a otros Jedi con una
+          precisión casi artística durante los combates. Como Maestra Jedi, Avar
+          no solo destaca en el campo de batalla, sino también como líder
+          compasiva y símbolo de esperanza para toda la galaxia. Siempre busca
+          lo correcto, incluso cuando las decisiones son difíciles, y actúa como
+          guía espiritual y moral en tiempos de oscuridad. Durante la expansión
+          de la República hacia el Borde Exterior, Avar se enfrenta a amenazas
+          desconocidas como los Nihil, un grupo de saqueadores violentos que
+          desafían el orden galáctico. Su lucha contra la oscuridad no es solo
+          con el sable de luz, sino con el poder de la empatía, la conexión y la
+          armonía.
+        </p>
+        <img
+          src="../imagenes/personajes/HighRepublicAvarKriss.webp"
+          alt="HighRepublicAvarKriss"
+        />
+      </div>
+      <div>
+        <h3>Stellan Gios, el Guardián del Deber y la Sabiduría</h3>
+        <p>
+          Stellan Gios fue un Maestro Jedi destacado durante la era de la Alta
+          República, recordado por su profunda conexión con la Fuerza, su
+          rectitud moral y su incansable compromiso con el deber. Como uno de
+          los miembros más respetados de la Orden Jedi, Stellan no solo era un
+          hábil guerrero con el sable de luz, sino también un ejemplo de
+          equilibrio y racionalidad en tiempos de caos. Formado junto a Avar
+          Kriss y Elzar Mann, con quienes compartía un lazo especial, Stellan
+          encarnaba la imagen pública del Jedi ideal: diplomático, sabio y
+          siempre guiado por los principios del Consejo Jedi. Donde Avar
+          irradiaba empatía y armonía, Stellan representaba la responsabilidad y
+          el orden. Su estilo de liderazgo era calmo pero firme, y su juicio era
+          frecuentemente buscado en situaciones complejas. Durante las amenazas
+          provocadas por los Nihil y los Drengir, Stellan asumió un rol
+          protagónico, tanto en el campo de batalla como en los foros de
+          decisión galáctica. Sin embargo, detrás de su serenidad también
+          cargaba con el peso de sus dudas internas, al verse obligado a
+          confrontar los límites del dogma Jedi ante los desafíos de una galaxia
+          cambiante. El legado de Stellan Gios es el de un Jedi íntegro, cuya
+          luz brilló con dignidad hasta el final. Su historia nos recuerda que
+          incluso los más sabios deben aprender a adaptarse, y que el verdadero
+          heroísmo también nace de la humildad.
+        </p>
+        <img src="../imagenes/personajes/StellanGios.webp" alt="StellanGios" />
+      </div>
+      <div>
+        <h3>Marchion Ro o el Ojo de los Nihil, Señor del Caos</h3>
+        <p>
+          Marchion Ro fue una figura envuelta en misterio, crueldad y
+          estrategia, cuyo nombre resonó como un eco de terror durante los días
+          más oscuros de la Alta República. Como líder supremo de los Nihil, una
+          organización de merodeadores salvajes y despiadados, Marchion no solo
+          desató el caos en la galaxia, sino que también cambió para siempre la
+          manera en la que la Orden Jedi concebía la amenaza del lado oscuro. A
+          diferencia de los villanos clásicos guiados por el poder o la
+          venganza, Marchion Ro fue impulsado por una visión oscura y personal:
+          hacer caer a los Jedi desde dentro, debilitando su fe,
+          desestabilizando sus estructuras y sembrando el miedo donde antes
+          había esperanza. Con acceso a secretos antiguos, tecnología prohibida
+          y un artefacto misterioso capaz de influir en la Fuerza misma, Ro se
+          convirtió en un enemigo impredecible y letal. Su mente fría y
+          calculadora contrastaba con la brutalidad de sus aliados, lo que lo
+          hacía aún más peligroso: era un villano que no solo sabía golpear,
+          sino cuándo y cómo hacerlo. Mientras los Jedi luchaban por mantener el
+          orden y la luz, Marchion Ro tejía una red de intrigas, traiciones y
+          ataques coordinados que dejaron cicatrices profundas en la galaxia y
+          en la propia Orden Jedi. En un tiempo donde la esperanza parecía
+          invencible, Marchion Ro demostró que incluso la luz puede temer a la
+          sombra.
+        </p>
+        <img src="../imagenes/personajes/marchionRo.webp" alt="marchionRo" />
+      </div>
+    </section>
+    <!--Abrimos un nuevo Section para Republica Galactica-->
+    <!--Armo scroll para irme al menu de navegacion-->
+    <section class="republicaGalactica" id="republica_galactica">
+      <h2>Republica Galactica</h2>
+      <p>
+        Durante siglos, la República Galáctica fue el corazón político y
+        espiritual de la galaxia. Desde los majestuosos salones del Senado en
+        Coruscant hasta los más remotos sistemas estelares, la República
+        representó un ideal de paz, justicia y diplomacia, sostenido por los
+        nobles Caballeros Jedi. Sin embargo, tras su fachada de armonía, crecían
+        las semillas del conflicto. En esta era convulsa surgieron figuras
+        legendarias, tanto héroes como villanos, cuyas decisiones definieron el
+        destino de millones. Esta sección está dedicada a aquellos personajes
+        que marcaron la historia en los últimos días de la República: sus
+        guardianes, sus líderes y quienes provocaron su caída.
+      </p>
+      <!--Abrimos un div para cada personaje para luego en css aplicar los colores distintivos-->
+      <div>
+        <!--Agregamos un video a este personaje-->
+        <h3>Yoda, el Sabio Maestro de los Jedi</h3>
+        <p>
+          Durante más de 800 años, el Maestro Yoda fue la guía espiritual de la
+          Orden Jedi y una de las voces más influyentes en el Consejo Jedi.
+          Pequeño en estatura pero gigantesco en sabiduría, Yoda encarnaba los
+          valores más puros de la Fuerza: equilibrio, compasión y serenidad.
+          Conocido por su forma peculiar de hablar y su profunda conexión con la
+          Fuerza Viva, fue mentor de generaciones de Jedi. En tiempos de guerra,
+          su experiencia y poder fueron clave, aunque incluso él no pudo prever
+          la sombra que se cernía sobre la República. Su legado perdura como
+          símbolo de esperanza, incluso en los momentos más oscuros.
+        </p>
+        <div class="contenedor-grid">
+        <img
+          src="../imagenes/personajes/Yoda_Attack_of_the_Clones.png"
+          alt="yoda"
+        />
+        <video
+          src="../videos/Maestro Yoda vs Conde Dooku _ Star Wars -  El Ataque De Los Clones (2002) Movie Clip 4K UHD (LATINO).mp4"
+          controls
+        ></video>
+        </div>
+      </div>
+      <div>
+        <h3>Obi-Wan Kenobi, el Jedi Fiel al Deber</h3>
+        <p>
+          Obi-Wan Kenobi fue uno de los Jedi más nobles y comprometidos en los
+          últimos días de la República. Discípulo de Qui-Gon Jinn y maestro de
+          Anakin Skywalker, vivió entre la tradición y la tragedia. Fue el Jedi
+          que derrotó a Darth Maul, luchó valientemente en las Guerras Clon y,
+          con gran pesar, se enfrentó a su propio aprendiz cuando cayó al lado
+          oscuro. Su sabiduría, valor y sacrificio lo convirtieron en una
+          leyenda viviente, cuyo destino estuvo estrechamente ligado al ascenso
+          y caída de la República. Obi-Wan personifica el espíritu del Jedi que
+          lucha por lo correcto, incluso cuando todo parece perdido.
+        </p>
+        <img src="../imagenes/personajes/obi.avif" alt="obi" />
+      </div>
+      <div>
+        <h3>Padme Amidala, la Voz de la Democracia</h3>
+        <p>
+          Senadora de Naboo y antigua Reina, Padme Amidala fue una defensora
+          incansable de la paz, la justicia y la diplomacia. Con una voz firme y
+          un corazón compasivo, se enfrentó a la corrupción en el Senado
+          Galáctico y advirtió los peligros del poder excesivo. Su relación
+          secreta con Anakin Skywalker la situó en medio del conflicto entre los
+          Jedi y los Sith, y su trágico destino simboliza la pérdida de
+          inocencia de la República. Padmé fue más que una política: fue un faro
+          de integridad en una era marcada por la manipulación y la guerra.
+        </p>
+        <img src="../imagenes/personajes/Padme-SWE.jpg" alt="Padme" />
+      </div>
+      <div>
+        <h3>Palpatine, el Canciller Oscuro</h3>
+        <p>
+          Detrás de la máscara del Canciller Supremo Palpatine se ocultaba el
+          verdadero rostro del mal: Darth Sidious, Señor de los Sith. Con una
+          astucia sin igual, manipuló la política galáctica, creó las Guerras
+          Clon y orquestó la caída de la Orden Jedi desde dentro. Palpatine fue
+          el arquitecto de su propio ascenso al poder absoluto, transformando la
+          República en un Imperio bajo su control. Su historia es la de un
+          villano que se disfrazó de salvador, y cuya influencia alteró el
+          destino de toda la galaxia.
+        </p>
+        <div class="contenedor-grid">
+        <img
+          src="../imagenes/personajes/Palpatine-sonriendo.webp"
+          alt="Palpatine"
+        />
+        <img src="../imagenes/personajes/sidious.webp" alt="sidious" />
+        </div>
+      </div>
+      <div>
+        <!--Agregamos un video a este personaje-->
+        <h3>Anakin Skywalker, el Elegido que Cayo</h3>
+        <p>
+          Anakin Skywalker fue el Jedi más prometedor de su generación, señalado
+          como “el Elegido” destinado a traer equilibrio a la Fuerza. Héroe de
+          las Guerras Clon y pupilo de Obi-Wan Kenobi, su valentía solo era
+          igualada por su pasión. Sin embargo, el miedo a la pérdida y la
+          manipulación de Palpatine lo llevaron a un camino oscuro del que no
+          pudo escapar. Su transformación en Darth Vader selló el destino de la
+          República. La tragedia de Anakin es una de las historias más
+          conmovedoras de la saga: la de un héroe que cayó, pero cuya redención
+          daría nueva esperanza a la galaxia.
+        </p>
+        <div class="contenedor-grid">
+        <img src="../imagenes/personajes/anakin.webp" alt="anakin" />
+        <video
+          src="../videos/Obi-Wan & Anakin vs Conde Dooku - Escena Pelea _ Star Wars La Venganza De Los Sith (2005) Clip 4K.mp4"
+          controls
+        ></video>
+      </div>
+      <div>
+        <h3>Conde Dooku, el Jedi que se Volvió Hereje</h3>
+        <p>
+          Antiguo Maestro Jedi y mentor de Qui-Gon Jinn, el Conde Dooku fue un
+          aristócrata idealista que perdió la fe en la República. Seducido por
+          el lado oscuro, se convirtió en Darth Tyranus, líder del movimiento
+          separatista y pieza clave en el plan de Palpatine para destruir a los
+          Jedi. Aunque afirmaba luchar por una nueva galaxia libre de
+          corrupción, su alianza con los Sith lo llevó a la traición y la
+          destrucción. Su figura refleja la peligrosa combinación entre nobleza,
+          desilusión y ambición desmedida.
+        </p>
+        <img src="../imagenes/personajes/dooku.jpg" alt="dooku" />
+        </div>
+      </div>
+      <div>
+        <h3>Jango Fett, el Cazador que dio Origen a un Ejército</h3>
+        <p>
+          Jango Fett fue uno de los cazarrecompensas más temidos de su época,
+          conocido por su precisión letal, su armadura mandaloriana y su código
+          de honor profesional. Fue elegido como modelo genético para el
+          ejército de clones de la República, dando origen a una fuerza de
+          soldados idénticos entrenados para la guerra. Además, exigió un clon
+          sin modificaciones, a quien crió como su hijo: Boba Fett. Jango es una
+          figura clave en los orígenes del conflicto que definiría la galaxia, y
+          su legado perduró mucho más allá de su muerte.
+        </p>
+        <img
+          src="../imagenes/personajes/Jango_Fett_(Star_Wars_character).png"
+          alt="Jango"
+        />
+      </div>
+      <div>
+        <h3>Qui-Gon Jinn, el Jedi que Siguió la Voz de la Fuerza Viva</h3>
+        <p>
+          Qui-Gon Jinn fue un Maestro Jedi poco convencional, recordado por su
+          profunda conexión con la Fuerza Viva y su firme voluntad de seguir sus
+          propios principios, incluso cuando estos chocaban con las normas del
+          Consejo Jedi. Maestro de Obi-Wan Kenobi, Qui-Gon creyó en la profecía
+          del Elegido y descubrió a Anakin Skywalker en Tatooine, viendo en él
+          un futuro que nadie más se atrevía a aceptar. Su independencia,
+          sabiduría y compasión lo hicieron un Jedi único: más preocupado por lo
+          correcto que por lo establecido. Su trágica muerte a manos de Darth
+          Maul marcó el comienzo de una nueva era de conflicto, pero su legado
+          vivió a través de Obi-Wan y más tarde, como el primer Jedi que logró
+          preservar su conciencia después de la muerte, guiando a otros incluso
+          desde el más allá.
+        </p>
+        <img src="../imagenes/personajes/Qui-Gon_Jinn.png" alt="QuiGon" />
+      </div>
+    </section>
+    <!--Abrimos un nuevo Section para El Imperio Galactico-->
+    <section class="imperioGalactico" id="imperio_galactico">
+      <h2>El Imperio Galactico</h2>
+      <p>
+        El Imperio Galáctico nació de las cenizas de la República, prometiendo
+        orden y estabilidad, pero rápidamente se convirtió en un régimen de
+        miedo, opresión y control absoluto. Bajo el mando del Emperador
+        Palpatine, anteriormente conocido como el Canciller Supremo, el Senado
+        fue disuelto, los Jedi perseguidos como traidores y la galaxia sometida
+        por el poder del lado oscuro. Las libertades individuales fueron
+        eliminadas, y la maquinaria militar imperial, con su flota de
+        destructores estelares, bases de combate y el temido Darth Vader como
+        ejecutor, aplastaba cualquier signo de rebelión.
+      </p>
+      <div>
+        <!--Darth Vader-->
+        <h3>Darth Vader, el Puño de Hierro del Imperio</h3>
+        <p>
+          Una vez conocido como Anakin Skywalker, el Caballero Jedi destinado a
+          traer equilibrio a la Fuerza, Darth Vader emergió de las cenizas de
+          una traición y una tragedia. Corrompido por el miedo, la ira y las
+          manipulaciones del Emperador Palpatine, Anakin se rindió al lado
+          oscuro y renació como un símbolo del terror galáctico. Su armadura
+          negra, su respiración mecánica y su presencia imponente se
+          convirtieron en la encarnación del poder imperial. Como mano derecha
+          del Emperador, lideró la purga de los Jedi, sofocó rebeliones y
+          aplastó la esperanza allá donde se atrevía a surgir. Sin embargo, bajo
+          la máscara y la máquina, quedaba un eco del hombre que fue. La
+          historia de Darth Vader no es solo la de un villano temible, sino
+          también la de una tragedia profunda, de redención tardía y sacrificio
+          final. En el corazón del Imperio, él fue tanto verdugo como víctima, y
+          su legado marcó para siempre el destino de la galaxia.
+        </p>
+        <img src="../imagenes/personajes/darthVader.jpg" alt="darthVader" />
+      </div>
+      <div>
+        <h3>Boba Fett, el Cazarrecompensas Letal</h3>
+        <p>
+          Hijo no clonado de Jango Fett, Boba Fett se convirtió en uno de los
+          cazarrecompensas más temidos de la galaxia. Silencioso, implacable y
+          altamente eficiente, trabajó frecuentemente para el Imperio y
+          especialmente para Darth Vader. Con su armadura mandaloriana, su nave
+          Slave I y su reputación inigualable, Boba Fett encarnaba el tipo de
+          justicia brutal que el Imperio utilizaba fuera del marco oficial. Fue
+          quien capturó a Han Solo y lo entregó a Jabba the Hutt, consolidando
+          su figura como una leyenda entre los mercenarios. Aunque actuaba por
+          contrato, su lealtad al Imperio era solo una herramienta más para
+          cumplir sus objetivos personales. En un régimen lleno de miedo, Boba
+          Fett era la amenaza silenciosa que acechaba desde las sombras.
+        </p>
+        <img src="../imagenes/personajes/bobaFett.jpg" alt="bobaFett" />
+      </div>
+      <div>
+        <h3>Gran Moff Tarkin, Estratega del Miedo Imperial</h3>
+        <p>
+          Wilhuff Tarkin fue uno de los oficiales más poderosos y temidos del
+          Imperio. Con mente fría, lógica militar implacable y una devoción
+          absoluta por el orden, Tarkin creía que gobernar mediante el miedo era
+          más eficaz que el uso constante de la fuerza. Fue el encargado del
+          control del Borde Exterior y supervisor directo de la Estrella de la
+          Muerte, símbolo del poderío imperial. Su brutalidad se reflejaba no
+          solo en las decisiones militares, sino en su disposición a destruir
+          planetas enteros si eso garantizaba obediencia. Para muchos, Tarkin
+          fue el rostro civilizado de la tiranía.
+        </p>
+        <img
+          src="../imagenes/personajes/Grand_Moff_Tarkin.png"
+          alt="Grand_Moff_Tarkin"
+        />
+      </div>
+      <div>
+        <h3>Orson Krennic, el Arquitecto de la Destrucción</h3>
+        <p>
+          Director del Departamento de Investigación de Armas Avanzadas del
+          Imperio, Orson Krennic fue el principal responsable del desarrollo de
+          la Estrella de la Muerte. Ambicioso, manipulador y sediento de
+          reconocimiento, Krennic estaba obsesionado con consolidar su poder
+          dentro del círculo íntimo del Emperador. Utilizó a científicos como
+          Galen Erso para llevar adelante el proyecto, ocultando sus verdaderos
+          fines. Aunque marginado por figuras como Tarkin, Krennic dejó una
+          huella permanente en la historia galáctica al impulsar la creación del
+          arma más temida del Imperio. Su historia es la de un hombre que buscó
+          grandeza a cualquier costo.
+        </p>
+        <img src="../imagenes/personajes/orsonKrennic.jpg" alt="orsonKrennic" />
+      </div>
+      <div>
+        <h3>Darth Maul, el Renacido del Lado Oscuro</h3>
+        <p>
+          Aunque su ascenso comenzó durante los últimos días de la República,
+          Darth Maul mantuvo una conexión directa con la oscuridad que alimentó
+          al Imperio. Tras ser dado por muerto por Obi-Wan Kenobi, sobrevivió,
+          reconstruido por el odio y una furia insaciable. Creó su propio
+          imperio criminal y desafió tanto a los Sith como al Imperio desde las
+          sombras. Su obsesión con la venganza, en especial hacia Kenobi,
+          definió su existencia. Maul no fue solo un guerrero feroz con un sable
+          doble: fue una amenaza persistente, un recordatorio de que el lado
+          oscuro no siempre sigue las reglas del poder establecido.
+        </p>
+        <img src="../imagenes/personajes/darthMaul.jpeg" alt="darthMaul" />
+      </div>
+      <div>
+        <h3>El Gran Inquisidor, el Cazador de los Jedi Caídos</h3>
+        <p>
+          El Gran Inquisidor fue el líder de los Inquisidores del Imperio, una
+          fuerza de usuarios del lado oscuro dedicada a erradicar a los Jedi
+          sobrevivientes de la Orden 66. Antiguo Guardián del Templo Jedi en
+          Coruscant, su caída fue tan profunda como aterradora. Armado con un
+          sable giratorio y una devoción ciega hacia Darth Vader, el Inquisidor
+          utilizaba tácticas de miedo, manipulación y fuerza bruta para aplastar
+          cualquier resistencia. Su figura imponente y su lealtad al Imperio lo
+          convirtieron en una herramienta letal en la purga de la luz que
+          quedaba en la galaxia.
+        </p>
+        <img
+          src="../imagenes/personajes/granInquisidor.jpeg"
+          alt="granInquisidor"
+        />
+      </div>
+      <div>
+        <h3>Galen Erso, el Científico que Saboteó al Imperio</h3>
+        <p>
+          Galen Erso fue un brillante ingeniero forzado a trabajar en el
+          proyecto de la Estrella de la Muerte. Aunque públicamente se le
+          reconocía como uno de los creadores del arma, en secreto introdujo una
+          falla crítica en su núcleo, enviando un mensaje oculto a su hija Jyn
+          para advertir a la Rebelión. Su historia es la de un hombre atrapado
+          entre el deber y la moral, entre su familia y la obligación
+          científica. Gracias a su sacrificio, la Alianza Rebelde logró
+          encontrar la forma de destruir el arma más poderosa del Imperio. Galen
+          demostró que incluso dentro del régimen más opresivo, una chispa de
+          esperanza puede encender una revolución.
+        </p>
+        <img src="../imagenes/personajes/galen_erso.webp" alt="galen_erso" />
+      </div>
+    </section>
+    <!--Section basado solo para personajes de Resistencia / Primera Orden-->
+    <section class="resistenciaPrimeraOrden" id="resistencia">
+      <h2>Resistencia / Primera Orden</h2>
+      <p>
+        La caída del Imperio no trajo paz duradera a la galaxia. En su lugar,
+        surgieron nuevas sombras bajo la forma de la Primera Orden, un régimen
+        aún más despiadado que buscaba restaurar el control absoluto y sembrar
+        el miedo. Frente a esta amenaza, se alzó la Resistencia: un grupo
+        diverso de valientes guerreros, pilotos, ex soldados y líderes que
+        heredaron el espíritu rebelde. Esta era es el escenario de una nueva
+        generación de héroes y villanos, donde la Fuerza vuelve a despertar, las
+        lealtades se ponen a prueba y el conflicto entre la luz y la oscuridad
+        se renueva con fuerza. Bienvenido a una etapa donde el pasado aún pesa,
+        pero el futuro se escribe con fuego, coraje... y esperanza.
+      </p>
+      <div>
+        <h3>Rey, la Heredera de la Esperanza</h3>
+        <p>
+          Nacida en el árido planeta Jakku, Rey comenzó su camino como una
+          chatarrera solitaria sin conocimiento de su linaje ni de su conexión
+          con la Fuerza. Su despertar repentino marcó el surgimiento de una
+          nueva generación de usuarios sensibles a la Fuerza. Valiente, empática
+          y determinada, Rey luchó por comprender su lugar en el conflicto
+          galáctico mientras enfrentaba verdades dolorosas sobre su pasado.
+          Entrenada por Leia y Luke, y tentada por Kylo Ren, encontró su propia
+          identidad como defensora de la luz. En el enfrentamiento final contra
+          Palpatine, Rey se convirtió en el símbolo definitivo de la esperanza
+          renovada, demostrando que el legado Jedi podía renacer desde lo más
+          humilde.
+        </p>
+        <img
+          src="../imagenes/personajes/Rey_Star_Wars.png"
+          alt="Rey_Star_Wars"
+        />
+      </div>
+      <div>
+        <h3>Kylo Ren, el Guerrero Dividido</h3>
+        <p>
+          Hijo de Leia Organa y Han Solo, y discípulo de Luke Skywalker, Ben
+          Solo fue un joven sensible a la Fuerza destinado a continuar el legado
+          de los Jedi. Sin embargo, la manipulación de Snoke y el eco oscuro de
+          su linaje lo arrastraron hacia el lado oscuro, convirtiéndose en Kylo
+          Ren, el líder de los Caballeros de Ren y uno de los rostros más
+          temidos de la Primera Orden. Internamente dividido entre su herencia
+          luminosa y su ambición oscura, Kylo fue tanto ejecutor como víctima
+          del conflicto galáctico. Su redención final, al sacrificarse para
+          salvar a Rey, cerró el arco de un personaje marcado por el dolor, la
+          ira y el perdón.
+        </p>
+        <img src="../imagenes/personajes/Kylo_Ren.webp" alt="Kylo_Ren" />
+      </div>
+      <div>
+        <h3>Poe Dameron, el Piloto del Espíritu Rebelde</h3>
+        <p>
+          Hijo de combatientes de la Rebelión original, Poe Dameron se convirtió
+          en uno de los mejores pilotos de la Resistencia y un símbolo del
+          coraje rebelde. A bordo de su X-Wing negra, lideró innumerables
+          misiones contra la Primera Orden, siempre al frente de la acción.
+          Impulsivo, carismático y decidido, Poe fue también un líder en
+          construcción, aprendiendo a equilibrar la valentía con la
+          responsabilidad. Su evolución como comandante reflejó el crecimiento
+          de la nueva generación de héroes que debían tomar el relevo en tiempos
+          de oscuridad. Fue el vínculo entre el pasado rebelde y el futuro de la
+          lucha por la libertad.
+        </p>
+        <img src="../imagenes/personajes/poeDameron.jpeg" alt="poeDameron" />
+      </div>
+      <div>
+        <h3>Finn, el Stormtrooper que Eligió la Libertad</h3>
+        <p>
+          FN-2187 fue criado desde niño para servir a la Primera Orden como un
+          stormtrooper más, pero un acto de conciencia en su primera batalla
+          cambió su destino para siempre. Renombrado Finn por Poe Dameron, huyó
+          del régimen opresivo y se unió a la Resistencia. A lo largo de su
+          viaje, Finn descubrió su propia conexión con la Fuerza y el valor de
+          luchar por los demás. Su humanidad, lealtad y coraje lo convirtieron
+          en un héroe inesperado, capaz de cambiar el rumbo de la guerra con
+          decisiones impulsadas por el corazón. Su historia es una oda al libre
+          albedrío y al poder de elegir un camino distinto.
+        </p>
+        <img src="../imagenes/personajes/finn.jpg" alt="finn" />
+      </div>
+      <div>
+        <!--General Hux con imagen y discurso a La Primera Orden-->
+        <h3>General Hux, la Ambición al Servicio del Miedo</h3>
+        <p>
+          Armitage Hux fue uno de los líderes más visibles y radicales de la
+          Primera Orden. Joven, fanático y despiadado, comandó con puño de
+          hierro y una fe ciega en la supremacía de su organización. Fue el
+          responsable del uso de la Base Starkiller, un arma capaz de destruir
+          sistemas estelares enteros. Su rivalidad con Kylo Ren, marcada por el
+          desprecio mutuo, reflejaba las tensiones internas de la Primera Orden.
+          Sin embargo, su ego y deseo de poder lo llevaron incluso a traicionar
+          desde dentro, revelando la fragilidad de un régimen construido sobre
+          el miedo y la competencia destructiva.
+        </p>
+        
+        <div class="contenedor-grid">
+        <img src="../imagenes/personajes/generalHux.jpg" alt="generalHux" />
+        <video
+          src="../videos/Discurso del General Hux (Latino) HD.mp4"
+          controls
+        ></video>
+        </div>
+      </div>
+      <div>
+        <h3>BB-8, el Droide con Corazón de Héroe</h3>
+        <p>
+          Pequeño, esférico y con una energía inagotable, BB-8 fue mucho más que
+          un droide de astromecánica: fue compañero leal, portador de
+          información vital y símbolo de la resistencia frente al autoritarismo.
+          Asignado inicialmente a Poe Dameron, BB-8 fue clave en la búsqueda de
+          Luke Skywalker y en múltiples misiones junto a Rey y Finn. Su
+          expresividad, ingenio y valentía lo convirtieron en uno de los héroes
+          más queridos de la nueva trilogía. En una galaxia convulsionada por
+          guerras, BB-8 recordó a todos que incluso los más pequeños pueden
+          tener un impacto enorme.
+        </p>
+        <img src="../imagenes/personajes/bb8.webp" alt="bb8" />
+      </div>
+      <div>
+        <h3>Leia Organa, la General de la Esperanza</h3>
+        <p>
+          Antes princesa, ahora general, Leia Organa fue el corazón
+          inquebrantable de la Resistencia. Hija de Padmé Amidala y Anakin
+          Skywalker, hermana de Luke y madre de Ben Solo, su vida estuvo marcada
+          por el conflicto, pero nunca por la rendición. Tras la caída del
+          Imperio, Leia advirtió el surgimiento de la Primera Orden cuando
+          muchos aún miraban hacia otro lado. Fundó la Resistencia y la lideró
+          con sabiduría, estrategia y un profundo sentido del deber. Aunque la
+          política la rechazó, nunca dejó de luchar por la libertad. Su
+          liderazgo inspiró a nuevas generaciones, y su conexión con la Fuerza,
+          aunque discreta, la mantuvo siempre como un faro de luz incluso en los
+          momentos más oscuros.
+        </p>
+        <img src="../imagenes/personajes/leia_organa.jpg" alt="leia_organa" />
+      </div>
+      <div>
+        <h3>Han Solo, el Contrabandista que Nunca Abandonó la Lucha</h3>
+        <p>
+          Héroe de la Alianza Rebelde, Han Solo volvió a las sombras tras el
+          ascenso de la Primera Orden, alejado del conflicto y marcado por la
+          pérdida de su hijo, Ben. Sin embargo, cuando la galaxia más lo
+          necesitó, regresó para ayudar a la Resistencia, pilotando el Halcón
+          Milenario una vez más. Su carácter rebelde, su ingenio y su corazón
+          escondido tras la dureza fueron clave para inspirar a los nuevos
+          héroes. Su sacrificio frente a Kylo Ren no fue en vano: encendió una
+          chispa de redención que cambiaría el destino de su hijo y de toda la
+          galaxia. Han fue siempre libre, pero eligió luchar cuando realmente
+          importaba.
+        </p>
+        <img src="../imagenes/personajes/hanSolo.jpg" alt="hanSolo" />
+      </div>
+      <div>
+        <h3>Luke Skywalker, el Maestro Exiliado</h3>
+        <p>
+          Tras derrotar al Imperio, Luke intentó reconstruir la Orden Jedi, pero
+          el fracaso con su aprendiz Ben Solo lo sumió en el exilio. Alejado del
+          conflicto y atormentado por sus errores, se refugió en Ahch-To, el
+          primer templo Jedi. Sin embargo, el surgimiento de Rey y la amenaza de
+          la Primera Orden lo obligaron a enfrentar nuevamente su destino. A
+          través de un acto de pura conexión con la Fuerza, se proyectó a través
+          de la galaxia para dar tiempo a la Resistencia, inspirando una nueva
+          esperanza. Luke cerró su historia como una leyenda viviente: el Jedi
+          que cayó, se levantó y dio su vida por la luz una vez más.
+        </p>
+        <img
+          src="../imagenes/personajes/lukeSkywalker.webp"
+          alt="lukeSkywalker"
+        />
+      </div>
+    </section>
+    <section class="finalPersonajes">
+      <p>
+        Mientras haya quienes se levanten contra la oscuridad, la Fuerza siempre
+        encontrará su camino.
+      </p>
+    </section>
+
+    <!--Pie de pagina-->
+    <footer
+      class="footerImagenes"
+    >
+    <div class="footerRedes">
+      <a href="mailto:tuemail@gmail.com" target="_blank" style="margin: 0 15px">
+        <img
+          src="https://img.icons8.com/ios-filled/30/ffffff/gmail-new.png"
+          alt="Gmail"
+        />
+      </a>
+      <a
+        href="https://wa.me/5491234567890"
+        target="_blank"
+        style="margin: 0 15px"
+      >
+        <img
+          src="https://img.icons8.com/ios-filled/30/ffffff/whatsapp.png"
+          alt="WhatsApp"
+        />
+      </a>
+      <a
+        href="https://www.facebook.com/tuusuario"
+        target="_blank"
+        style="margin: 0 15px"
+      >
+        <img
+          src="https://img.icons8.com/ios-filled/30/ffffff/facebook.png"
+          alt="Facebook"
+        />
+      </a>
+      <a
+        href="https://www.instagram.com/tuusuario"
+        target="_blank"
+        style="margin: 0 15px"
+      >
+        <img
+          src="https://img.icons8.com/ios-filled/30/ffffff/instagram-new.png"
+          alt="Instagram"
+        />
+      </a>
+      </div>
+
+      <p>© 2025 Todos los derechos reservados</p>
+    </footer>
+    <!-- Bootstrap JS con Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  </body>
+</html>
